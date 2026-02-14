@@ -1,0 +1,10 @@
+[project]
+name = "face-recognition"
+version = "0.1.0"
+description = "Face recognition MVP with whitelist approval"
+requires-python = ">=3.10"
+dependencies = [
+    "deepface>=0.0.89",
+    "opencv-python>=4.8.0",
+    "tf-keras>=2.15.0",
+]
